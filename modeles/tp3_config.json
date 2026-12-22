@@ -1,0 +1,11 @@
+{
+  "modele": "TF-IDF n-grammes de caracteres (3-5) + regression logistique, sur l'hote normalise",
+  "entree": "hote en minuscules, sans schema, sans 'www.', sans chemin",
+  "sortie": "probabilite d'hameconnage (0 a 1)",
+  "seuil": 0.69,
+  "performances_test": {
+    "precision": 0.9825,
+    "rappel": 0.6684,
+    "FPR": 0.0092
+  }
+}
